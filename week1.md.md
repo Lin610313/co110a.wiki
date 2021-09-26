@@ -17,4 +17,5 @@ CHIP And {
     Not(in=ab,out=out);
 
 }
-```![error](http://programmermagazine.github.io/y201412/img/andGate.png)
+```
+![error](http://programmermagazine.github.io/y201412/img/andGate.png)
