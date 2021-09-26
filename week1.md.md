@@ -19,3 +19,21 @@ CHIP And {
 }
 ```
 ![error](http://programmermagazine.github.io/y201412/img/andGate.png)
+
+# Not
+```
+/**
+ * Not gate:
+ * out = not in
+ */
+
+CHIP Not {
+    IN in;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Nand(a=in, b=in, out=out);
+}
+```
+![error](http://programmermagazine.github.io/y201412/img/notGate.png)
