@@ -18,7 +18,7 @@ CHIP And {
 
 }
 ```
-![error](http://programmermagazine.github.io/y201412/img/andGate.png)
+
 
 # Not
 ```
@@ -36,7 +36,7 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ```
-![error](http://programmermagazine.github.io/y201412/img/notGate.png)
+
 
 # Or
 ```
@@ -58,7 +58,7 @@ CHIP Or {
 }
 
 ```
-![error](http://programmermagazine.github.io/y201412/img/orGate.png)
+
 
 #Xor
 ```
@@ -81,7 +81,7 @@ CHIP Xor {
 }
 
 ```
-![error](http://programmermagazine.github.io/y201412/img/xorGate.png)
+
 
 #Mux
 ```
