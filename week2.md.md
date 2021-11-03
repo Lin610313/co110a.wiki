@@ -176,3 +176,6 @@ CHIP DMux8Way {
     DMux(in=t2, sel=sel[1], a=g, b=h);
 }
 ```
+# 迪摩根定律
+
+# 七段顯示器--e
