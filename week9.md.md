@@ -26,7 +26,7 @@ CHIP Memory {
     Mux16(a=o0 ,b=o12 ,sel=address[14] ,out=out);
 }
 ```
-![error](https://drive.google.com/file/d/1OaGX7zGEnvvztTsh1F1vDwEN99qM71bK/view)
+![error](https://drive.google.com/file/d/1OaGX7zGEnvvztTsh1F1vDwEN99qM71bK/view?usp=sharing)
 
 
 
