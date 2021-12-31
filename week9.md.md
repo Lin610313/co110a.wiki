@@ -26,6 +26,10 @@ CHIP Memory {
     Mux16(a=o0 ,b=o12 ,sel=address[14] ,out=out);
 }
 ```
+![error](http://163.28.10.78/content/vocation/control/tp_nh/control/tp_nh/logic/ch8/ch8/p22-3.gif)
+
+
+
 # Coupute
 ```
 CHIP Computer {
