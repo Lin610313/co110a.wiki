@@ -24,7 +24,7 @@ CHIP Not16 {
     Not(in=in[15], out=out[15]);
 }
 ```
-
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18409.jpg)
 # And16
 ```
 CHIP And16 {
@@ -51,6 +51,8 @@ CHIP And16 {
     And(a=a[15] ,b=b[15] ,out=out[15]);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18408.jpg)
 # Or16
 ```
 CHIP Or16 {
@@ -77,6 +79,8 @@ CHIP Or16 {
     Or(a=a[15]] ,b=b[15] ,out=out[15]);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18407.jpg)
 # Mux16
 ```
 CHIP Mux16 {
@@ -103,6 +107,8 @@ CHIP Mux16 {
     Mux(a=a[15], b=b[15], sel=sel, out=out[15]);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18410.jpg)
 # Or8Way
 ```
 CHIP Or8Way {
@@ -120,6 +126,8 @@ CHIP Or8Way {
     Or(a=t5, b=t6, out=out);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18414.jpg)
 # Mux4Way16
 ```
 CHIP Mux4Way16 {
@@ -134,6 +142,8 @@ CHIP Mux4Way16 {
 }
 
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18637.jpg)
 # Mux8Way16
 ```
 CHIP Mux8Way16 {
@@ -149,6 +159,8 @@ CHIP Mux8Way16 {
     Mux16(a=t1, b=t2, sel=sel[2], out=out);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18636.jpg)
 # DMux4Way
 ```
 CHIP DMux4Way {
@@ -161,6 +173,8 @@ CHIP DMux4Way {
     DMux(in=in, sel=sel[1], a=c, b=d);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18635.jpg)
 # DMux8Way
 ```
 CHIP DMux8Way {
@@ -176,6 +190,9 @@ CHIP DMux8Way {
     DMux(in=t2, sel=sel[1], a=g, b=h);
 }
 ```
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18634.jpg)
 # 迪摩根定律
-
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18633.jpg)
 # 七段顯示器--e
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18631.jpg)
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18632.jpg)
