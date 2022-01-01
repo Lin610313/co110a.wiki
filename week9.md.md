@@ -27,7 +27,7 @@ CHIP Memory {
 }
 ```
 
-![error]()
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18374.jpg)
 
 
 # Coupute
