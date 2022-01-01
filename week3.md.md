@@ -10,6 +10,8 @@ CHIP HalfAdder
     And(a=a, b=b, out=carry);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18400.jpg)
 # FullAdder
 ```
 CHIP HalfAdder 
@@ -22,6 +24,8 @@ CHIP HalfAdder
     And(a=a, b=b, out=carry);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18404.jpg)
 # Add16
 ```
 CHIP Add16
@@ -49,6 +53,8 @@ CHIP Add16
     FullAdder(a=a[15], b=b[15], c=carry14, carry=carry15, sum=out[15]);
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18405.jpg)
 # Inc16
 ```
 CHIP Inc16 {
@@ -76,3 +82,6 @@ CHIP Inc16 {
    HalfAdder(a=in[15], b=t15, carry=t16, sum=out[15]);
 }
 ```
+
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18406.jpg)
