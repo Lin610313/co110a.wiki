@@ -38,3 +38,5 @@ CHIP ALU {
 
 }
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18399.jpg)
