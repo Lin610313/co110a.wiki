@@ -68,3 +68,5 @@ index:
 1  : 1時 若 ALU 輸出等於0，則 PC 更新為 ARegister 輸出
 0  : 1時 若 ALU 輸出大於0，則 PC 更新為 ARegister 輸出
 ```
+
+![error](https://github.com/Lin610313/co110a/blob/master/coa123/18397.jpg)
