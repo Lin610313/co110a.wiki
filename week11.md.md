@@ -9,3 +9,19 @@
 ![error](https://github.com/Lin610313/co110a/blob/master/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-01-03%20011012.png)
 ## 馬克士威方程式
 ![error](https://github.com/Lin610313/co110a/blob/master/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-01-03%20011232.png)
+
+## 尤拉數
+![error](https://github.com/Lin610313/co110a/blob/master/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-01-03%20124554.png)
+
+![error](https://github.com/Lin610313/co110a/blob/master/%E5%B0%A4%E6%8B%89%E6%95%B8.png)
+
+### 尤拉公式
+![error](https://github.com/Lin610313/co110a/blob/master/%E5%B0%A4%E6%8B%89%E5%85%AC%E5%BC%8F.png)
+
+
+## 泰勒展開式
+
+
+![error](https://github.com/Lin610313/co110a/blob/master/%E6%B3%B0%E5%8B%92%E5%B1%95%E9%96%8B%E5%BC%8F.png)
+
+![error](https://github.com/Lin610313/co110a/blob/master/%E9%BA%A5%E5%85%8B%E7%BE%85%E7%90%B3%E6%A5%B5%E6%95%B8.png)
