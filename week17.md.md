@@ -1,4 +1,4 @@
-[https://github.com/Lin610313/co110a/wiki/week1.md](第一週作業nand2tetris 第一章 1-6 題)
+[第一週作業nand2tetris 第一章 1-6 題](https://github.com/Lin610313/co110a/wiki/week1.md)
 [https://github.com/Lin610313/co110a/wiki/week2.md](第二週作業nand2tetris 第一章 後半)
 [https://github.com/Lin610313/co110a/wiki/week3.md](第三週作業nand2tetris 第二章 前四題)
 [https://github.com/Lin610313/co110a/wiki/week4.md](第四週作業nand2tetris 第二章 的 ALU)
