@@ -15,3 +15,4 @@
 *[第十五週](week15.md)
 *[第十六週](week16.md)
 *[nand2tetris作業](week17.md)
+*[筆記](week18.md)
