@@ -33,3 +33,5 @@
 *[第十六週作業心得](week16.md)
 
 *[nand2tetris作業](week17.md)
+
+*[筆記](week18.md)
