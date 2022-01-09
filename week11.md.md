@@ -36,3 +36,10 @@
 
 ### 傅立葉離散轉換
 ![error](https://github.com/Lin610313/co110a/blob/master/%E5%AF%8C%E9%BA%97%E8%AA%92%E8%BD%89%E6%8F%9B.png)
+
+### 慢速傅立葉轉換
+
+![error](https://github.com/Lin610313/co110a/blob/master/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-01-09%20142024.png)
+```
+快速的要用遞迴
+```
