@@ -16,4 +16,5 @@
 *[第十六週](week16.md)
 *[nand2tetris作業](week17.md)
 *[筆記](week18.md)
-[平時小作業](week19.md)
+*[平時小作業](week19.md)
+*[期末](期末.md)
