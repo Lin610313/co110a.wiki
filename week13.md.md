@@ -26,3 +26,17 @@ Verilog 支持其他編程語言接口（PLI）進行進一步擴展。PLI 允�
 ## MIPS CPU
 
 ![error](https://github.com/Lin610313/co110a/blob/master/MIPS.png)
+
+
+## Hyper-Threading
+
+![error](https://github.com/Lin610313/co110a/blob/master/Hyoer.png)
+
+## GPU
+```
+GPU是為了顯示發展出來的
+CPU是為了作業系統
+```
+
+![error](https://github.com/Lin610313/co110a/blob/master/GPU.png)
+
